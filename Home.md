@@ -16,6 +16,8 @@ https://wiki.postgresql.org/wiki/Psycopg2_Tutorial - quick tutorial on psycopg2
 http://initd.org/psycopg/docs/cursor.html - documentaiton on psycopg2
 	http://initd.org/psycopg/docs/usage.html#query-parameters - passing parameters
 https://stackoverflow.com/questions/34600003/converting-json-to-string-in-python
+https://www.pythonforbeginners.com/cheatsheet/python-file-handling - file handling cheatsheet
+
 # Installation
 
 # Future Tasks
