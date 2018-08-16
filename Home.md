@@ -1,6 +1,7 @@
 # Decisions Made and Why
 
 Postgresql9.6 - latest version on fbsd server available, can do hybrid relational and json
+
 Config File Syntax - pure json, after reading https://martin-thoma.com/configuration-files-in-python/
 
 CWCryptoWatch class is being designed, the class should cut down on a lot of code re-use and will basically build it to be a code base that will try and call the cache from the local postgresql database first before calling the API at cryptowatch.
