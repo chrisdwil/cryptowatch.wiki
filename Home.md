@@ -25,3 +25,5 @@ https://www.pythonforbeginners.com/cheatsheet/python-file-handling - file handli
 Move postgresql to amazon?
 Tighten up database security on apps capable of loading vs reading
 Sys.stdout and std.err at some point ?
+
+Experiment with different ways to query data from jsonb results column w/o having to use a column for the api call, and/or filter by data in the jsonb results column
