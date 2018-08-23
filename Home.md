@@ -18,6 +18,7 @@ http://initd.org/psycopg/docs/cursor.html - documentaiton on psycopg2
 	http://initd.org/psycopg/docs/usage.html#query-parameters - passing parameters
 https://stackoverflow.com/questions/34600003/converting-json-to-string-in-python
 https://www.pythonforbeginners.com/cheatsheet/python-file-handling - file handling cheatsheet
+https://hashrocket.com/blog/posts/faster-json-generation-with-postgresql - great read on turning queries/rows into json arrays w/ key: value syntax
 
 # Installation
 
